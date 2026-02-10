@@ -1,0 +1,6 @@
+# Virtual environments
+myvenv/
+env/
+ENV/
+.venv/
+.python-version
